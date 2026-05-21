@@ -1,0 +1,5 @@
+.env
+venv/
+.venv/
+__pycache__/
+*.pycstreamlit run yourscript.py
